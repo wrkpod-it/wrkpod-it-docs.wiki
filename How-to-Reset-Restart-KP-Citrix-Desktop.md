@@ -1,4 +1,4 @@
-Steps:
+Quick Steps:
 1. Log in to Citrix via the web application.
 2. On the KP Citrix Desktop, click the drop-down arrow.
 3. Under Actions, select Restart.
