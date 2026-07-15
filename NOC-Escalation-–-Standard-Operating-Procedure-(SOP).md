@@ -14,6 +14,8 @@ Disconnect or turn off any active VPN connections.
 
 Use LAN Only
 
+https://sourceforge.net/projects/winmtr/files/Latest/WinMTR-v092.zip/download
+
 
 Turn off Wi-Fi.
 
