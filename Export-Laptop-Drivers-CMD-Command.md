@@ -1,9 +1,7 @@
-DOS
-dism /online /export-driver /destination:"D:\BackupDrivers"
-
 Important: Change D:\BackupDrivers to an actual external drive letter or separate partition (e.g., E:\BackupDrivers or F:\BackupDrivers). Do not back them up to your C: drive, as reformatting will wipe them.
 
 Step-by-Step Instructions
+
 1.Connect an External Drive:Prerequisite.Plug in a USB flash drive or external hard drive with at least 5-10 GB of free space. Open This PC in File Explorer and note its drive letter (e.g., D:, E:, or F:).
 
 2.Open Command Prompt as Administrator:Press the Windows Key, type cmd, right-click Command Prompt, and select Run as administrator. Click Yes if prompted by User Account Control (UAC).
