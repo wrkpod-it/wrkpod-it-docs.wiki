@@ -38,7 +38,7 @@ Screenshot the full output
 
 
 External/Public IP
-Go to:https://ifconfig.com/
+Go to:https://ifconfig.co
 Screenshot the page showing the public IP
 
 
